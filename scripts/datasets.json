@@ -1,0 +1,72 @@
+[
+  {
+    "name": "roadNet-CA",
+    "page": "https://snap.stanford.edu/data/roadNet-CA.html",
+    "url": "https://snap.stanford.edu/data/roadNet-CA.txt.gz",
+    "published_vertices": 1965206,
+    "published_edges": 2766607,
+    "directed": false,
+    "download": true,
+    "record_limit": 5600000,
+    "compressed_bytes_head": 17892860,
+    "last_modified": "Thu, 03 Dec 2009 01:09:02 GMT",
+    "etag": "\"2aa06bf-11105fc-479c8a300c780\"",
+    "checked_at_utc": "2026-11-22T13:57:35.878499+00:00"
+  },
+  {
+    "name": "web-Google",
+    "page": "https://snap.stanford.edu/data/web-Google.html",
+    "url": "https://snap.stanford.edu/data/web-Google.txt.gz",
+    "published_vertices": 875713,
+    "published_edges": 5105039,
+    "directed": true,
+    "download": true,
+    "record_limit": 5200000,
+    "compressed_bytes_head": 21168784,
+    "last_modified": "Thu, 03 Dec 2009 01:09:31 GMT",
+    "etag": "\"2aa06ff-1430290-479c8a4bb48c0\"",
+    "checked_at_utc": "2026-11-22T13:57:38.589289+00:00"
+  },
+  {
+    "name": "soc-Epinions1",
+    "page": "https://snap.stanford.edu/data/soc-Epinions1.html",
+    "url": "https://snap.stanford.edu/data/soc-Epinions1.txt.gz",
+    "published_vertices": 75879,
+    "published_edges": 508837,
+    "directed": true,
+    "download": true,
+    "record_limit": 600000,
+    "compressed_bytes_head": 1630437,
+    "last_modified": "Thu, 03 Dec 2009 01:09:04 GMT",
+    "etag": "\"2aa06c5-18e0e5-479c8a31f4c00\"",
+    "checked_at_utc": "2026-11-22T13:57:41.037255+00:00"
+  },
+  {
+    "name": "com-DBLP",
+    "page": "https://snap.stanford.edu/data/com-DBLP.html",
+    "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+    "published_vertices": 317080,
+    "published_edges": 1049866,
+    "directed": false,
+    "download": true,
+    "record_limit": 1100000,
+    "compressed_bytes_head": 4138463,
+    "last_modified": "Tue, 17 Apr 2012 22:22:01 GMT",
+    "etag": "\"3380011-3f25df-4bde75e1e9440\"",
+    "checked_at_utc": "2026-11-22T13:57:43.697760+00:00"
+  },
+  {
+    "name": "soc-LiveJournal1",
+    "page": "https://snap.stanford.edu/data/soc-LiveJournal1.html",
+    "url": "https://snap.stanford.edu/data/soc-LiveJournal1.txt.gz",
+    "published_vertices": 4847571,
+    "published_edges": 68993773,
+    "directed": true,
+    "download": false,
+    "skip_reason": "Peak construction/sort memory is not comfortable with current host headroom and 3.8 GiB WSL RAM.",
+    "compressed_bytes_head": 259619239,
+    "last_modified": "Thu, 03 Dec 2009 01:09:26 GMT",
+    "etag": "\"2aa06c7-f7979a7-479c8a46efd80\"",
+    "checked_at_utc": "2026-11-22T13:57:46.372356+00:00"
+  }
+]

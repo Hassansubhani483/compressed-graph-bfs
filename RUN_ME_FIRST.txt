@@ -1,0 +1,48 @@
+BYTE-AWARE COMPRESSED BFS — FINAL SUBMISSION
+Prepared: 6 December 2026
+
+PLATFORM
+Ubuntu 24.04 x86_64 or WSL2 Ubuntu. This is a Linux C++17/OpenMP project.
+Required system tools: GCC/G++, CMake, Make, Python 3.12 with venv support.
+Offline Python wheels and six graph inputs are included. Build outputs and
+executables are intentionally omitted and are rebuilt after extraction.
+
+QUICK START
+Extract the ZIP, open a terminal in this folder, then run:
+
+  bash RUN_PROJECT.sh --test-only
+
+The script installs bundled Python packages offline, verifies the included
+inputs, builds Release and Debug/sanitizer versions, and runs CTest.
+
+LIVE DEMO
+After setup, run:
+
+  mkdir -p results/demo-rmat
+  build/release/graph_bench --input data/synthetic/rmat-s16-ef8-seed42.txt --name demo-rmat --output results/demo-rmat --mode core --smoke
+
+The demo compares every method against serial BFS and writes a timing CSV.
+See DEMO.md for method names and CSV interpretation.
+
+FULL BENCHMARK
+  bash RUN_PROJECT.sh --benchmark
+
+This starts the full resource-guarded pipeline and writes a new timestamped
+directory. It can take much longer than the live demo. The included six-graph
+raw result set is in results/benchmarks/all-datasets-20261206T103952Z-i5-1145G7/.
+That run detected swap-in activity on three graphs; its timings are marked
+exploratory in the technical report.
+
+SUBMISSION CONTENTS
+README.md                         Build, input, output and result overview
+Final_Technical_Report.pdf        Six-page technical report, references included
+Final_Presentation.pptx           Six-slide presentation
+DEMO.md                           Exact demonstration instructions
+src/, include/, tests/, scripts/  Source, configuration and scripts
+data/                             Six graphs and original SNAP archives
+results/benchmarks/...            Raw latest timings and validation evidence
+ATTRIBUTION.md, REFERENCES.md      Attribution and references
+
+The ZIP excludes executable binaries, build trees and Python virtual
+environments. The actual section/group ZIP name must follow the course guide:
+PDC_SECTION_GroupXX.zip.
